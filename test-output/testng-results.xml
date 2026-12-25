@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-09-09T22:39:56 IST" name="Command line suite" finished-at="2026-09-09T22:39:57 IST" duration-ms="1186">
+    <groups>
+    </groups>
+    <test started-at="2026-09-09T22:39:56 IST" name="Command line test" finished-at="2026-09-09T22:39:57 IST" duration-ms="1186">
+      <class name="com.apiautomation.sumValidation">
+        <test-method signature="sumOfCourse()[pri:0, instance:com.apiautomation.sumValidation@297fa3cf]" started-at="2026-09-09T22:39:56 IST" name="sumOfCourse" finished-at="2026-09-09T22:39:57 IST" duration-ms="1151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sumOfCourse -->
+      </class> <!-- com.apiautomation.sumValidation -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>

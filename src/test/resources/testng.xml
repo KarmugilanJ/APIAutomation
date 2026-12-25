@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Automation TestNG Suite">
+    <test name="OAuth Payments">
+        <classes>
+            <class name="com.apiautomation.Oauth_retrieveDetails"/>
+        </classes>
+    </test>
+</suite>
